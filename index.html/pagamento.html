@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagamento - Raízes do Nordeste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Pagamento</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="menu.html">Cardápio</a>
+      <a href="cadastro.html">Cadastro</a>
+       <a href="pagamento.html">Pagamento</a>
+       <a href="comanda.html">Comanda</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Resumo do Pedido</h2>
+      <ul id="carrinho"></ul>
+      <p id="total">Total: R$0,00</p>
+    </section>
+
+    <section>
+      <h2>Forma de Entrega</h2>
+      <label><input type="radio" name="entrega" value="delivery" checked> Delivery</label>
+      <label><input type="radio" name="entrega" value="retirada"> Retirada</label>
+    </section>
+
+    <section>
+      <h2>Forma de Pagamento</h2>
+      <label><input type="radio" name="pagamento" value="pix" checked> Pix</label>
+      <label><input type="radio" name="pagamento" value="cartao"> Cartão (crédito/débito)</label>
+      <label><input type="radio" name="pagamento" value="dinheiro"> Dinheiro</label>
+
+      <div id="trocoArea" style="display:none;">
+        <label>Precisa de troco para quanto?</label>
+        <input type="number" id="troco" min="0">
+      </div>
+    </section>
+
+    <button onclick="finalizarPedido()">Finalizar Pedido</button>
+  </main>
+  <footer>
+    <p>&copy; 2026 Raízes do Nordeste</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

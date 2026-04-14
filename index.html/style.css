@@ -1,0 +1,72 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0e0d0d;
+  color: #100f0f;
+}
+
+header {
+  background: linear-gradient(90deg, #fdf2f2, #f3e7e7);
+  padding: 1rem;
+  text-align: center;
+  color: rgb(5, 4, 4);
+}
+
+nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: rgb(16, 15, 15);
+  font-weight: bold;
+}
+
+button {
+  background-color: #ff7f11;
+  color: rgb(8, 8, 8);
+  border: none;
+  padding: 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e76f00;
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+  nav {
+    display: flex;
+    justify-content: center;
+  }
+}
+.produto {
+  border: 1px solid #292828;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+  background-color: #eee9e9;
+}
+
+.produto img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.produto h3 {
+  color: #f3ecec;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("image_2169bec3.png")no-repeat center center fixed;
+  width: 100%;
+    height: 60vh; 
+  background-size: cover;
+  color: #2e05fa;
+  width: 100%;
+    height: 60vh; 
+    filter: brightness(150%);
+}
+

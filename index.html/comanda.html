@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comanda - Raízes do Nordeste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Comanda do Pedido</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="menu.html">Cardápio</a>
+      <a href="cadastro.html">Cadastro</a>
+      <a href="pagamento.html">Pagamento</a>
+      <a href="comanda.html">Comanda</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Dados do Cliente</h2>
+      <p id="cliente"></p>
+    </section>
+
+    <section>
+      <h2>Itens do Pedido</h2>
+      <ul id="itens"></ul>
+      <p id="total"></p>
+    </section>
+
+    <section>
+      <h2>Entrega e Pagamento</h2>
+      <p id="entrega"></p>
+      <p id="pagamento"></p>
+      <p id="troco"></p>
+    </section>
+
+    <section>
+      <h2>Status do Pedido</h2>
+      <p id="status"></p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Raízes do Nordeste</p>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const pedido = JSON.parse(localStorage.getItem("pedido"));
+      if (!pedido) {
+        document.body.innerHTML = "<h2>Nenhum pedido encontrado.</h2>";
+        return;
+      }
+
+      // Dados do cliente
+      const cliente = pedido.cliente;
+      document.getElementById("cliente").innerText =
+        `Nome: ${cliente.nome}\nTelefone: ${cliente.telefone}\nEmail: ${cliente.email}\nEndereço: ${cliente.endereco}`;
+
+      // Itens do pedido
+      let lista = document.getElementById("itens");
+      let total = 0;
+      pedido.carrinho.forEach(item => {
+        total += item.preco * item.quantidade;
+        lista.innerHTML += `<li>${item.nome} - R$${item.preco} x ${item.quantidade}</li>`;
+      });
+      document.getElementById("total").innerText = "Total: R$" + total.toFixed(2);
+
+      // Entrega e pagamento
+      document.getElementById("entrega").innerText = "Entrega: " + pedido.entrega;
+      document.getElementById("pagamento").innerText = "Pagamento: " + pedido.pagamento;
+      if (pedido.troco) {
+        document.getElementById("troco").innerText = "Troco para: R$" + pedido.troco;
+      }
+
+      // Status
+      document.getElementById("status").innerText = "Status: " + pedido.status;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio - Raízes do Nordeste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cardápio</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cadastro.html">Cadastro</a>
+      <a href="pagamento.html">Pagamento</a>
+        <a href="menu.html">Cardápio</a>
+    </nav>
+  </header>
+  <main>
+    <section id="produtos">
+      <h2>Pratos Típicos</h2>
+      <div class="produto">
+    
+        <h3>Baião de Dois</h3>
+        <p>Arroz com feijão verde, queijo coalho e temperos nordestinos.</p>
+        <p>Preço: R$25,00</p>
+        <button onclick="adicionarAoCarrinho({nome:'Baião de Dois', preco:25})">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="produto">
+        
+        <h3>Carne de Sol</h3>
+        <p>Carne de sol grelhada com macaxeira frita e manteiga de garrafa.</p>
+        <p>Preço: R$35,00</p>
+        <button onclick="adicionarAoCarrinho({nome:'Carne de Sol', preco:35})">Adicionar ao carrinho</button>
+      </div>
+
+      <div class="produto">
+        
+        <h3>Tapioca</h3>
+        <p>Tapioca recheada com queijo coalho e coco ralado.</p>
+        <p>Preço: R$15,00</p>
+        <button onclick="adicionarAoCarrinho({nome:'Tapioca', preco:15})">Adicionar ao carrinho</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Carrinho</h2>
+      <ul id="carrinho"></ul>
+      <p id="total">Total: R$0,00</p>
+      <a href="pagamento.html"><button>Ir para Pagamento</button></a>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Raízes do Nordeste</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - Raízes do Nordeste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cadastro de Cliente</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="menu.html">Cardápio</a>
+      <a href="pagamento.html">Pagamento</a>
+       <a href="cadastro.html">Cadastro</a>
+       <a href="comanda.html">Comanda</a>
+    </nav>
+  </header>
+  <main>
+    <form id="cadastroForm">
+      <label>Nome completo:</label>
+      <input type="text" name="nome" required>
+
+      <label>Telefone:</label>
+      <input type="tel" name="telefone" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Endereço:</label>
+      <textarea name="endereco" required></textarea>
+
+      <label>
+        <input type="checkbox" name="lgpd" required>
+        Aceito os termos da LGPD
+      </label>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2026 Raízes do Nordeste</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
